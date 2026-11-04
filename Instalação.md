@@ -1,7 +1,5 @@
 # Instalação
 
-> **Atenção:** a **v0.1.0** é só a base inicial do app, sem biblioteca de cursos, reprodução de vídeo ou transcrição. Para usar o que esta wiki descreve, baixe a **v0.2.0** ou mais nova. Veja [[Home]].
-
 O VibePlayer não tem instalador: você baixa um arquivo compactado, extrai e abre o programa. Não é preciso instalar mais nada para o app rodar, exceto o VLC no Linux.
 
 ## Requisitos

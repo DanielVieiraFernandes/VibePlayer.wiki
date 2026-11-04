@@ -1,7 +1,5 @@
 # Perguntas frequentes
 
-> **Atenção:** a biblioteca, o progresso, a transcrição e os backups descritos aqui entram na **v0.2.0**. Veja [[Home]].
-
 ## Onde ficam meus dados?
 
 Tudo fica em uma pasta do seu usuário, e nada é gravado dentro das pastas dos seus cursos.

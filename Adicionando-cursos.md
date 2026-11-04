@@ -1,7 +1,5 @@
 # Adicionando cursos
 
-> **Atenção:** esta função entra na **v0.2.0**. A v0.1.0 não tem biblioteca de cursos. Veja [[Home]].
-
 Tudo acontece na aba **Aulas**, no painel à direita. Seus vídeos continuam onde estão: o app só lê as pastas. Ele não copia, não move e não apaga nenhum arquivo.
 
 Com a biblioteca vazia, a aba mostra os botões **Adicionar pasta de cursos** e **Adicionar vídeos**. Depois do primeiro curso, os dois viram ícones no topo da aba, ao lado de **Atualizar biblioteca**.

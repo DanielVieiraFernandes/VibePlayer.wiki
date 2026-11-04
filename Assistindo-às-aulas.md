@@ -1,7 +1,5 @@
 # Assistindo às aulas
 
-> **Atenção:** esta função entra na **v0.2.0**. A v0.1.0 não toca vídeos. Veja [[Home]].
-
 Clique em uma aula na aba **Aulas** e o vídeo começa a tocar. Se você já tinha começado essa aula, ele retoma de onde parou.
 
 ## Controles

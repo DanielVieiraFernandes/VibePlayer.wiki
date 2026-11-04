@@ -1,7 +1,5 @@
 # Transcrição
 
-> **Atenção:** esta função entra na **v0.2.0**. Confira em [Releases](https://github.com/DanielVieiraFernandes/VibePlayer/releases) se ela já está disponível.
-
 O VibePlayer transforma a fala da aula em texto, com o tempo de cada trecho. Tudo acontece no seu computador: depois de baixar o modelo uma vez, a transcrição funciona sem internet, e nada da aula é enviado.
 
 A transcrição só roda quando você pede.

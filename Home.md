@@ -6,13 +6,9 @@ O VibePlayer é um programa para computador (Windows, macOS e Linux) para assist
 
 ## Em que pé está o projeto
 
-> **Atenção:** esta wiki descreve a **v0.2.0**. Confira em [Releases](https://github.com/DanielVieiraFernandes/VibePlayer/releases) se ela já está disponível.
->
-> A **v0.1.0** é só a base inicial do app: ela **não** tem biblioteca de cursos, reprodução de vídeo nem transcrição.
+O app segue em desenvolvimento. A versão mais recente está em [Releases](https://github.com/DanielVieiraFernandes/VibePlayer/releases).
 
 ## O que o app faz
-
-Estas funções chegam na v0.2.0:
 
 - **Organiza seus cursos:** você aponta uma pasta e o app monta a lista de cursos, módulos e aulas, na ordem certa ("2 - …" antes de "10 - …").
 - **Toca as aulas:** com controles de volume, velocidade (de 0,5× a 2×), tela cheia e atalhos de teclado.
