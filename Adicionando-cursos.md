@@ -1,6 +1,6 @@
 # Adicionando cursos
 
-> **Atenção:** esta função chega na próxima versão publicada. A v0.1.0 ainda não tem biblioteca de cursos. Veja [[Home]].
+> **Atenção:** esta função entra na **v0.2.0**. A v0.1.0 não tem biblioteca de cursos. Veja [[Home]].
 
 Tudo acontece na aba **Aulas**, no painel à direita. Seus vídeos continuam onde estão: o app só lê as pastas. Ele não copia, não move e não apaga nenhum arquivo.
 
@@ -99,7 +99,7 @@ Se nenhuma aula conhecida for encontrada no lugar escolhido, o app avisa e pergu
 
 Clique no **⋯** do curso (ou com o botão direito sobre ele), escolha **Remover da biblioteca** e confirme.
 
-**Nenhum arquivo é apagado do seu computador**: o curso só sai do app. Mas o progresso desse curso é apagado junto e não volta se você adicionar o curso de novo.
+**Nenhum arquivo é apagado do seu computador**: o curso só sai do app. Mas o progresso desse curso é apagado junto e não volta se você adicionar o curso de novo. As transcrições ficam guardadas: se o curso voltar, é só pedir de novo, sem esperar o processamento.
 
 Alguns detalhes:
 

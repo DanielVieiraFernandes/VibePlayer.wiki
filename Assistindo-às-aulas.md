@@ -1,6 +1,6 @@
 # Assistindo às aulas
 
-> **Atenção:** esta função chega na próxima versão publicada. A v0.1.0 ainda não toca vídeos. Veja [[Home]].
+> **Atenção:** esta função entra na **v0.2.0**. A v0.1.0 não toca vídeos. Veja [[Home]].
 
 Clique em uma aula na aba **Aulas** e o vídeo começa a tocar. Se você já tinha começado essa aula, ele retoma de onde parou.
 
@@ -36,7 +36,7 @@ Se a aula não abrir, a área do vídeo mostra o motivo: o arquivo não foi enco
 | Ctrl + → | Próxima aula |
 | Ctrl + ← | Aula anterior |
 | Ctrl + B | Mostrar ou ocultar o painel lateral |
-| Ctrl + 1, 2, 3 ou 4 | Ir para as abas Aulas, Chat, Resumo ou Pontos principais |
+| Ctrl + 1, 2, 3, 4 ou 5 | Ir para as abas Aulas, Transcrição, Chat, Resumo ou Pontos principais |
 
 No **macOS**, use **⌘** no lugar de Ctrl.
 

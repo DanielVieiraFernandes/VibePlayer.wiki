@@ -1,6 +1,6 @@
 # Perguntas frequentes
 
-> **Atenção:** a biblioteca, o progresso e os backups descritos aqui chegam na próxima versão publicada. Veja [[Home]].
+> **Atenção:** a biblioteca, o progresso, a transcrição e os backups descritos aqui entram na **v0.2.0**. Veja [[Home]].
 
 ## Onde ficam meus dados?
 
@@ -24,11 +24,11 @@ O que há dentro dela:
 
 | Item | O que guarda |
 |---|---|
-| `vibePlayer.db` | Seus cursos, o progresso das aulas e as preferências |
+| `vibePlayer.db` | Seus cursos, o progresso das aulas, as transcrições e as preferências |
 | `backups/` | Cópias automáticas de `vibePlayer.db` |
 | `thumbnails/` | Miniaturas das aulas, que o app gera de novo quando faltam |
 | `logs/` | Registros técnicos, úteis para investigar erros (o app mantém os últimos 14 arquivos) |
-| `models/` | Reservada para uma função futura |
+| `models/` | O modelo baixado para a [[Transcrição]] |
 
 ## Como zerar o app?
 
@@ -38,7 +38,7 @@ Isso faz o app voltar a ser como no primeiro uso.
 2. Apague a pasta `VibePlayer` indicada acima.
 3. Abra o app de novo.
 
-Seus vídeos não são afetados, porque ficam em outro lugar. Mas a biblioteca, o progresso, as preferências e **os backups** são apagados, já que os backups ficam dentro dessa pasta. Se quiser guardar uma cópia, copie a pasta `backups` para outro lugar antes.
+Seus vídeos não são afetados, porque ficam em outro lugar. Mas a biblioteca, o progresso, as transcrições, o modelo baixado, as preferências e **os backups** são apagados, já que os backups ficam dentro dessa pasta. Se quiser guardar uma cópia, copie a pasta `backups` para outro lugar antes.
 
 ## Como funcionam os backups?
 
@@ -70,7 +70,7 @@ Essa janela aparece quando o app não consegue atualizar o banco de dados ao abr
 
 ## Apareceu "O VLC não está instalado". E agora?
 
-Essa mensagem é do Linux: o app usa o VLC do sistema para tocar os vídeos. Veja como resolver em [[Instalação]].
+Essa mensagem é do Linux: o app usa o VLC do sistema para tocar e transcrever os vídeos. Na aba Transcrição, o aviso aparece como "VLC necessário". Veja como resolver em [[Instalação]].
 
 ## Remover um curso apaga meus vídeos?
 
@@ -80,9 +80,13 @@ Não. O curso só sai do app, e nenhum arquivo é apagado do computador. O progr
 
 O arquivo do vídeo não está mais onde o app esperava. Veja [o que significa "Indisponível"](Adicionando-cursos#o-que-significa-indisponível).
 
+## A transcrição envia minhas aulas para a internet?
+
+Não. A transcrição roda no seu computador. A única conexão é o download do modelo, feito uma vez e depois da sua confirmação. Veja [[Transcrição]].
+
 ## Onde está o chat com a IA?
 
-Ainda não existe. A transcrição, o chat, o resumo e os pontos principais estão planejados, sem data. As abas já aparecem no app, mas ainda não fazem nada.
+Ainda não existe. O chat, o resumo e os pontos principais estão planejados, sem data. As abas já aparecem no app, mas ainda não fazem nada.
 
 ## O botão de configurações não funciona. É um erro?
 
