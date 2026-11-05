@@ -96,4 +96,4 @@ Ainda não. O app acompanha o tema do seu sistema.
 
 ## O app se atualiza sozinho?
 
-Ainda não. Veja [como atualizar](Instalação#atualizar-para-uma-versão-nova).
+Ainda não. Veja como atualizar em [[Instalação]].

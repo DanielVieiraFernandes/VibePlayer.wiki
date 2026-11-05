@@ -31,7 +31,7 @@ Até agora, o app só foi testado de verdade no **Windows**. Há pacotes para ma
 
 ## Páginas desta wiki
 
-- [[Instalação]]: requisitos, como baixar e como abrir o app.
+- [[Instalação]]: requisitos e como instalar, atualizar e remover o app.
 - [[Adicionando cursos|Adicionando-cursos]]: como colocar seus cursos no app.
 - [[Assistindo às aulas|Assistindo-às-aulas]]: controles, atalhos e progresso.
 - [[Transcrição]]: como gerar o texto das aulas, tempos esperados e legendas aceitas.
