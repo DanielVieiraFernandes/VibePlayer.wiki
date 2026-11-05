@@ -6,7 +6,7 @@ A transcrição só roda quando você pede.
 
 ## Como transcrever
 
-**Uma aula:** abra a aula, vá para a aba **Transcrição** e clique em **Transcrever esta aula**. Também dá para usar **Transcrever** no menu **⋯** da aula.
+**Uma aula:** abra a aula, vá para a aba **Transcrição** (o ícone de linhas de texto, no painel à direita) e clique em **Transcrever esta aula**. Também dá para usar **Transcrever** no menu **⋯** da aula.
 
 **Um curso inteiro:** no menu **⋯** do curso, escolha **Transcrever curso**.
 

@@ -2,7 +2,21 @@
 
 Clique em uma aula na aba **Aulas** e o vídeo começa a tocar. Se você já tinha começado essa aula, ele retoma de onde parou.
 
+## Painel lateral
+
+As abas do painel à direita são ícones. Passe o mouse sobre um deles para ver o nome. A aba aberta fica em destaque, e o nome dela aparece como título acima dos ícones.
+
+| Ícone | Aba |
+|---|---|
+| Câmera de vídeo | Aulas |
+| Linhas de texto | Transcrição |
+| Balão de conversa | Chat |
+| Folha | Resumo |
+| Marcador | Pontos principais |
+
 ## Controles
+
+**No próprio vídeo:** um clique pausa ou retoma a aula. Um duplo clique entra ou sai da tela cheia, sem pausar. O clique simples leva um instante para agir, porque o app espera para ver se vem um segundo clique.
 
 A barra abaixo do vídeo tem, da esquerda para a direita:
 
@@ -40,7 +54,7 @@ No **macOS**, use **⌘** no lugar de Ctrl.
 
 ### Quando um atalho não funciona
 
-Clique uma vez no vídeo e tente de novo. As setas e as letras só valem quando o foco está no player, porque na lista de aulas as setas servem para navegar.
+Clique uma vez no vídeo e tente de novo. Esse clique também pausa ou retoma a aula. As setas e as letras só valem quando o foco está no player, porque na lista de aulas as setas servem para navegar.
 
 Espaço, Esc e os atalhos com Ctrl (ou ⌘) valem em qualquer lugar, com uma exceção: se o foco estiver em um botão, Espaço aciona esse botão.
 
@@ -48,7 +62,7 @@ Nenhum atalho do player dispara enquanto você digita em um campo de texto.
 
 ## Tela cheia
 
-Na tela cheia aparece só o vídeo. Enquanto a aula toca, os controles e o cursor somem depois de 3 segundos com o mouse parado, e voltam quando você mexe o mouse. Com a aula pausada, os controles continuam na tela.
+Na tela cheia aparece só o vídeo, ocupando a tela inteira, e a barra de controles fica por cima da imagem. Enquanto a aula toca, os controles e o cursor somem depois de 3 segundos com o mouse parado, e voltam quando você mexe o mouse. Com a aula pausada, os controles continuam na tela.
 
 Para sair, use Esc, F, o botão **Sair da tela cheia** ou um duplo clique no vídeo.
 

@@ -82,6 +82,10 @@ O arquivo do vídeo não está mais onde o app esperava. Veja [o que significa "
 
 Não. A transcrição roda no seu computador. A única conexão é o download do modelo, feito uma vez e depois da sua confirmação. Veja [[Transcrição]].
 
+## A janela ficou menor depois de atualizar. Por quê?
+
+A janela agora abre com 1100 × 700. Se o tamanho salvo era o padrão antigo, 1280 × 800, o app passa a usar o novo. Se você tinha escolhido outro tamanho, ele continua valendo.
+
 ## Onde está o chat com a IA?
 
 Ainda não existe. O chat, o resumo e os pontos principais estão planejados, sem data. As abas já aparecem no app, mas ainda não fazem nada.

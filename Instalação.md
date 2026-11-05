@@ -1,7 +1,5 @@
 # Instalação
 
-> **Atenção:** os instaladores chegam na próxima versão publicada. Enquanto a versão mais recente em [Releases](https://github.com/DanielVieiraFernandes/VibePlayer/releases) não trouxer esses arquivos, siga [Versão portátil](#versão-portátil).
-
 ## Requisitos
 
 Estes números são **sugestões**: ainda não foram testados em um computador fraco.
@@ -123,7 +121,7 @@ Seus dados continuam guardados; para apagá-los também, veja [como zerar o app]
 
 São os arquivos `.zip` (Windows) e `.tar.gz` (macOS e Linux): não instalam nada. É o caminho para distribuições Linux sem `.deb`, ou para quem prefere não instalar.
 
-Extraia o arquivo. Vai surgir uma pasta `VibePlayer`, com o programa `VibePlayer` dentro (no Windows, `VibePlayer.exe`). Abra esse programa. Os avisos de segurança são os mesmos do Windows e do macOS descritos acima.
+Extraia o arquivo. Vai surgir uma pasta `VibePlayer`, com o programa `VibePlayer` dentro (no Windows, `VibePlayer.exe`, com o ícone de um play branco sobre um quadrado violeta). Abra esse programa. Os avisos de segurança são os mesmos do Windows e do macOS descritos acima.
 
 Guarde a pasta inteira no lugar que preferir. O programa precisa dos outros arquivos que estão com ele, então não mova só o executável.
 

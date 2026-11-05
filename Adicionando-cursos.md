@@ -1,6 +1,6 @@
 # Adicionando cursos
 
-Tudo acontece na aba **Aulas**, no painel à direita. Seus vídeos continuam onde estão: o app só lê as pastas. Ele não copia, não move e não apaga nenhum arquivo.
+Tudo acontece na aba **Aulas**, o primeiro ícone do painel à direita. Seus vídeos continuam onde estão: o app só lê as pastas. Ele não copia, não move e não apaga nenhum arquivo.
 
 Com a biblioteca vazia, a aba mostra os botões **Adicionar pasta de cursos** e **Adicionar vídeos**. Depois do primeiro curso, os dois viram ícones no topo da aba, ao lado de **Atualizar biblioteca**.
 
